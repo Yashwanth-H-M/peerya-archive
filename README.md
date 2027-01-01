@@ -215,7 +215,7 @@ Instead of executing EmailJS calls in the client browser (which exposes secret k
 * **Founder Notification**: Uses template ID `founder_notification` to alert the founder of a new registration.
 
 ### 4. Environment Variables (`.env.local`)
-Create a `.env.local` file at the root of the project:
+Copy `.env.example` to `.env.local` at the root of the project, then fill in the values locally. Do not commit `.env.local` or real credentials:
 ```env
 # Supabase Configuration
 SUPABASE_URL=your_supabase_project_url
@@ -227,8 +227,8 @@ NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY=your_supabase_anon_key
 EMAILJS_PUBLIC_KEY=your_emailjs_public_key
 EMAILJS_PRIVATE_KEY=your_emailjs_private_token
 EMAILJS_SERVICE_ID=your_emailjs_service_id
-EMAILJS_TEMPLATE_ID_APPLICANT=applicant_confirmation
-EMAILJS_TEMPLATE_ID_FOUNDER=founder_notification
+EMAILJS_TEMPLATE_ID_APPLICANT=your_applicant_template_id
+EMAILJS_TEMPLATE_ID_FOUNDER=your_founder_template_id
 ```
 
 ---
