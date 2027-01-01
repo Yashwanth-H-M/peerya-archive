@@ -1,0 +1,8 @@
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+
+# Local build and dependency artifacts
+node_modules/
+.next/
